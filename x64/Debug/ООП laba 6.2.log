@@ -1,0 +1,11 @@
+﻿  Source.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 6.2\ООП laba 6.2\Array.h(28,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 6.2\ООП laba 6.2\Array.h(30,9): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 6.2\ООП laba 6.2\Array.h(32,9): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+  ООП laba 6.2.vcxproj -> C:\Users\LeGiOn\Desktop\палітєх\ООП laba 6.2\x64\Debug\ООП laba 6.2.exe
